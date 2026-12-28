@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env*
+!.env.example
+*.local
+*.tsbuildinfo
+.npm-cache/
+test-results/
+playwright-report/
